@@ -1,10 +1,10 @@
 # number-guessing-game
 system will guess a no. between 1 and 100 automatically you will have to guess it in lowest attempts by just knowing about guess if it is too high or low  
-# Project for fundamental of AIML(CSA2001) 
+### Project for fundamental of AIML(CSA2001) 
 Name-Ashish Rawat 
 Reg.No.-25BAI10345
 
-# python Number Guessing Game 
+### python Number Guessing Game 
 This is a simple game in Python where the user attempts to guess a randomly generated secret number within a fixed range (1 to 100) game will provides hints after each guess Too High or Too Low and tracks the number of attempts.
 
 ### Features 
